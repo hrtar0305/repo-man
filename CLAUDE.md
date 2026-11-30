@@ -8,6 +8,7 @@ AI 에이전트가 이 저장소에서 일을 이어받을 때 먼저 읽는 파
 
 - 문서: `docs/01-motivation.md`(동기), `docs/02-implementation-plan.md`(구현 계획), `docs/03-ai-usage-plan.md`(AI 사용 계획), `docs/research/`(근거 조사).
 - 세 문서가 따르는 공통 기준과 지금까지의 경과는 `docs/research/00-orchestrator-brief.md`에 있습니다. 7장이 가장 최근 결정입니다.
+- 이전 컴퓨터에 쌓여 있던 작업 메모 원본은 비공개 저장소 `hrtar0305/claude-handoff`의 `memory/repo-man/`에 있습니다.
 - 문서가 너무 깁니다(구현 계획 842줄). 소유자가 크게 줄이기를 원하고, 줄이는 스킬을 별도 저장소 `hrtar0305/no-tmi`에서 만들고 있습니다. 이 저장소 문서에는 아직 적용하지 않았습니다.
 
 ## 소유자가 정한 것
